@@ -4,9 +4,9 @@ A completed 8-bit computer project built around a Zilog Z80 CPU, 2 KiB of extern
 
 ## Project status
 
-**Completed prototype; original hardware is no longer available.** The project owner confirms that the Z80 successfully executed programs loaded by the Arduino Mega. The original firmware and circuit documentation have been preserved, but no photographs of the completed hardware remain.
+**Completed prototype; original hardware is no longer available.** The Z80 successfully executed programs loaded by the Arduino Mega. The original firmware and circuit documentation have been preserved, but no photographs of the completed hardware remain.
 
-This repository is therefore a technical record of the implementation, not a claim that the archived schematic is a fully verified, build-ready reproduction package. See [Known limitations and schematic notes](documentation/known-limitations.md) before attempting to recreate the circuit.
+This repository is a technical record of the implementation. See [Known limitations and schematic notes](documentation/known-limitations.md) before attempting to recreate the circuit.
 
 ## What it does
 
@@ -68,7 +68,3 @@ z80-computer/
 ## Reproduction notes
 
 The original hardware is no longer available, and the archived schematic contains unresolved differences from the firmware pin definitions. The documentation records those differences rather than silently guessing which revision was physically assembled. A new build should reconcile the button and LCD connections, confirm the upper Z80 address-line handling, and validate the wiring before power is applied.
-
-## License
-
-No license is currently specified. Unless a license is added, the repository should be treated as available for viewing but not automatically licensed for reuse.
