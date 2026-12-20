@@ -4,7 +4,7 @@ This document records details that should remain visible to anyone reviewing or 
 
 ## Original hardware is not available
 
-The project owner confirms that the physical prototype was completed and the Z80 successfully executed programs loaded by the Arduino. The original parts are no longer available, and no photographs of the completed hardware remain. The repository preserves the sketch and the V3 circuit schematic as a record of the project.
+The physical prototype was completed and the Z80 successfully executed programs loaded by the Arduino. The original parts are no longer available, and no photographs of the completed hardware remain. The repository preserves the sketch and the V3 circuit schematic as a record of the project.
 
 ## LCD was planned, not implemented
 
