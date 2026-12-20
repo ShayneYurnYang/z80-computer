@@ -8,7 +8,7 @@ The physical prototype was completed and the Z80 successfully executed programs 
 
 ## LCD was planned, not implemented
 
-The V3 schematic includes an LCD connected to the Arduino Mega's I2C pins. The project owner confirmed that the LCD was planned but was not implemented. The firmware contains no LCD initialization or display code.
+The V3 schematic includes an LCD connected to the Arduino Mega's I2C pins. The LCD was planned but was not implemented. The firmware contains no LCD initialization or display code.
 
 The firmware defines Arduino pin 20 as `/M1` and pin 21 as `/BUSREQ`. Those are also the Mega's SDA and SCL pins. The LCD connection shown in the schematic would therefore conflict with the firmware pin assignments if both were enabled as drawn.
 
